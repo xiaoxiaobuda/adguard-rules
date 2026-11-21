@@ -26850,6 +26850,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 @@||sc.youmaker.com/site/article/count?
 @@||scan.call.f.360.cn^
 @@||scene.cup.com.cn^
+@@||scorecardresearch.com/plugins/streaming-jwplayer/$script,domain=newstak.in
 @@||scorecardresearch.com^*/streamingtag_plugin_jwplayer.js
 @@||script-at.iocnt.net/iam.js$domain=oe24.at
 @@||scriptcat.org^
@@ -77483,6 +77484,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||houdaolj.com^
 ||house27.ch/counter/
 ||housecrm.com.br/track/
+||housewheels.com^
 ||houston-content.cresa.com^
 ||houston.advgo.net^
 ||houstonchronicle.com/413gkwMT/init.js
@@ -82362,6 +82364,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||jaab.bet555.com^
 ||jab88.com^
 ||jack.okkkk.com^
+||jackalsmovie.com^
 ||jackaow.com^
 ||jackdd.xyz^
 ||jackdd.xyz^
@@ -88664,6 +88667,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||lognew.cloooud.com^
 ||lognormal.net^$third-party
 ||logofa.st/js/script.js
+||logomet.com^
 ||logonext.tv.kuyun.com^
 ||logonext.tv.kuyun.com^
 ||logos.kiwibrowser.com^
@@ -97731,6 +97735,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||nissifresh.com^
 ||nithisp.cn^
 ||nithisp.cn^
+||nitrojiveband.com^
 ||nitrous-analytics.s3.amazonaws.com^
 ||niu.e.kuaishou.com^
 ||niulai0323166.space^
@@ -101925,6 +101930,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||pitaya.bytedance.com^
 ||pitcher.actonservice.com^
 ||pitk.birdgesdk.com^
+||pitmanmusic.com^
 ||pitrespite.com^
 ||pittaking.openapp.link^
 ||pivotpointsecurity.actonservice.com^
@@ -105768,6 +105774,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||reao27.xyz^
 ||reaonq.xn--hdks770u8f0a8dvzft.net^
 ||reauthenticator.com^
+||rebatecircle.com^
 ||rebelclover.com^
 ||rebelhen.com^
 ||rebelmouse.com/pharos/
@@ -105790,6 +105797,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||receptiveink.com^
 ||receptivereaction.com^
 ||recessrain.com^
+||recessremote.com^
 ||recipearena.com^
 ||recipediner.com^
 ||recipefy.net/analytics.js
@@ -105885,6 +105893,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||redwingforbusiness.redwingsafety.com^
 ||reebok.jp/resources/js/analysis/tracker.js
 ||reedbusiness.net^$third-party
+||reelboat.com^
 ||reelcombat.com^
 ||reelgood.com/v3.0/checkip
 ||reelup.io^$third-party
@@ -108539,6 +108548,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||sandbox-elq.keysight.com^
 ||sandbox.zjrmob.cn^
 ||sandboxbid.com^
+||sandshredder.com^
 ||sandstrophies.com^
 ||sandypocket.com^
 ||sandytaco.com^
@@ -110489,6 +110499,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||sfbpok.theluxurycloset.com^
 ||sfceszem.z1cdn.com^
 ||sfchronicle.com/413gkwMT/init.js
+||sfchronicle.com/api/client-logs
 ||sfcv.chinavi-shop.jp^
 ||sfdown.360safe.com^
 ||sfeedback.equa.cz^
@@ -121659,6 +121670,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||thecounter.com^$third-party
 ||thecounter.net^
 ||thecrazychili.com^
+||thedailybeast.com/metrics/
 ||thedailybeast.com/static/js/thirdparty.
 ||thefatherofsalmon.com^
 ||thefatherofsalmon.com^
