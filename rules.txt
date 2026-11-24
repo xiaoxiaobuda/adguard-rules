@@ -868,6 +868,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 /_/api/v2/analytics/?
 /_/lite/performance/*
 /_/trace/trace/*
+/__activity.gif?
 /__core/metrics.js
 /__imp_apg__/*
 /__rmn.gif?
@@ -1310,6 +1311,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 /api/datafast/*
 /api/drpStats
 /api/event-rfkj/*
+/api/event/collect|
 /api/events|$ping,~third-party
 /api/front/v2/observability$ping
 /api/getPos?jspath=/videos/view//*
@@ -1630,6 +1632,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 /chat_float.js*
 /chcounter/counter.php
 /check.php?referrer=
+/checkout/offer/trackShow
 /chicken.gif?*=
 /ck.m.honto.jp/c/*$image
 /ckip.
@@ -35067,6 +35070,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||*googleadsserving.cn^
 ||*igd.xml*^
 ||*isAds*^
+||*kpdz.com^
 ||*live-p2p*.bilibili*^
 ||*lkie16161lneonhdhdcc.com^
 ||*martrix_bbs.gif
@@ -37716,6 +37720,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||2pkf.com^
 ||2pogg4c.cn^
 ||2pogg4c.cn^
+||2q40st.com^
 ||2qjk.880.net^
 ||2qpqwkx.cn^
 ||2qpqwkx.cn^
@@ -38009,6 +38014,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||345ddz.com^
 ||34689.recommend_list.baidu.com^
 ||34885.xyz^
+||34c40b9d.hb749303.cc.cname.scname.com^
 ||34e278e.ed4d3uu.nl^
 ||34gw3.wasfeds.com^
 ||34mv.cc^
@@ -39781,6 +39787,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||6e0e88dbf2c9a1f6.com^
 ||6e10831926ae7a39.com^
 ||6e2j.hikedj.com^
+||6edcbe0be9588537.aladcdn.com^
 ||6f866.top^
 ||6f9tg.kaifu777.com^
 ||6fdghjidfg89sdfhdio.bolization.xcdbrd.com^
@@ -39957,6 +39964,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||737qq.pw^
 ||737s.pw^
 ||73a.app^
+||73a584249.cc^
 ||73qzwg.vip^
 ||74.226.208.51^
 ||74.86.12.173^
@@ -40148,9 +40156,11 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||7bpeople.com^$third-party
 ||7btc.ybvip.com^
 ||7bwa.7790.com^
+||7c00c5cf.cdn.75737156.com^
 ||7c10046fc4d4c211.com^
 ||7c27d50789b2c29f.com^
 ||7c5t.7790.com^
+||7c67a0f5.99844666.com^
 ||7c72.8890.com^
 ||7caa.com/Runtime/Js/
 ||7caa.com/Runtime/Js/
@@ -41072,6 +41082,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||9983x.com:8055^
 ||9983x.com^
 ||9984342.reddoorz.in^
+||99844666.com^
 ||9988742.com^
 ||999-proxy.com^
 ||999.com^
@@ -41626,6 +41637,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||a0b22.com^
 ||a0b22.com^
 ||a0b7cc9c082c6b87.com^
+||a0b8d980.75737156.com^
 ||a0c00.com^
 ||a0c00.com^
 ||a0c11.com^
@@ -50384,6 +50396,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||analytics.scorpion.co^
 ||analytics.seagate.com^
 ||analytics.shareaholic.com^
+||analytics.shelbyklein.com^
 ||analytics.shop.hisense.com^
 ||analytics.shopncaasports.com^
 ||analytics.shorte.st^
@@ -57441,6 +57454,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||byteoversea.com/monitor_browser/
 ||byteoversea.com/monitor_web/
 ||bytes.adweek.com/vs.js
+||bytes.media^
 ||byteshieldcdn.com.
 ||bytetcc.com^
 ||byteww.com^
@@ -58529,6 +58543,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||cdn-asp.yiye.ai^
 ||cdn-cbd-advert-prod.shuxinyc.com^
 ||cdn-channels-pixel.ex.co^
+||cdn-cluster.com^
 ||cdn-cq-2.gzhemera.com^
 ||cdn-daikuan.xjietiao.com^
 ||cdn-ds.com/analytics/
@@ -65055,6 +65070,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||deqixs.com/config/v7.js
 ||deqwas.net^$third-party
 ||derbypops.com^
+||derbysoftsec.com^$third-party
 ||derew6xbsc.xyz^
 ||derew6xbsc.xyz^
 ||dertyhsf.xyz^
@@ -66288,6 +66304,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||dmd.metaservices.microsoft.com^
 ||dmdgdu.atmosphera.com^
 ||dmdi.pl^$third-party
+||dmdpnsa7egugt.cloudfront.net^
 ||dme.lchzwz.com^
 ||dmeia.xyz^
 ||dmeia.xyz^
@@ -68617,6 +68634,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||eknz.cn^
 ||ekphpa.perfectlypriscilla.com^
 ||ekuailian.com.cn^
+||ekx742s9-u.cdnrn.com^
 ||el-memberclub.elcapp.cn^
 ||el.quizlet.com^
 ||el.siglo.mx^
@@ -69542,6 +69560,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||eperfectdata.com^$third-party
 ||epernn.cn^
 ||epezqy.plaisio.gr^
+||epfzydzaorcq3tr811ka.hb-hyhg.com^
 ||epicgolive.rainresources.com^
 ||epicoldschool.com^
 ||epicstrings.com^
@@ -71351,6 +71370,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ffyd.b72nt.com^
 ||ffyd.ck6xg.com^
 ||ffyd.cr5fy.com^
+||ffyd.ffgxv.com^
 ||ffyd.tqggk.com^
 ||ffyd.ynma2.com^
 ||ffyoo.com^
@@ -71543,6 +71563,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||finead.cn^
 ||finemines.com^
 ||fingerprint-upload.hellobike.com^
+||fingerprint.blockifyapp.com^
 ||fingerprint.com/events/
 ||fingerprinter-production.herokuapp.com^
 ||fingerprintjs.com/visitors/
@@ -72511,6 +72532,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ftp2.verypsp.com/55qp.jpg$image
 ||ftp2.verypsp.com/55qp.jpg$image
 ||ftpjust.sdf3rt243.cc^
+||ftpk.2dhxa.com^
 ||ftpmagic.com^
 ||fttiw.bvcmsw.cn^
 ||ftuart.chomedeynissan.com^
@@ -72598,6 +72620,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||funimg.pddpic.com.a.bdydns.com^
 ||funimg.pddpic.com^
 ||funkoonlinegb.club^
+||funkpit.com^
 ||funnelbox.actonservice.com^
 ||funneld.com^$third-party
 ||funnelserv.systems^
@@ -76321,6 +76344,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||hb5r.365111.com^
 ||hb727256.cc^
 ||hb7353.com^
+||hb749303.cc^
 ||hb815784.cc^
 ||hb8405.com.bseslb.com^
 ||hb8405.com^
@@ -76390,6 +76414,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||hcdnd101.sme.foreignv6.cdnhwcaoc115.cn^
 ||hcdnd101.sme^
 ||hcdnpe.iareduceri.ro^
+||hcdnw101.sme.foreign.cdnhwcaoc115.cn^
 ||hcdnw101.sme^
 ||hcdnw102.sme.cdnhwcibv122.com^$important
 ||hcdnw102.sme.cdnhwcibv122.com^$important
@@ -76805,12 +76830,14 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||hgssz.wlsc.xn--9krv3x413bbyb.com^$important
 ||hgt37.net^
 ||hgty2236.com^
+||hgty3232.com^
 ||hgty373.com^
 ||hgty3885.com^
 ||hgty6268.com^
 ||hgty6638.com^
 ||hgty8577.com^
 ||hgty9632.com^
+||hgvui987y7.x3m7bw8bdk86.com^
 ||hgyouxi.net/data/hgyouxiad/attach
 ||hgyouxi.net/data/hgyouxiad/attach
 ||hgzqxe.hanesbrandsinc.jp^
@@ -77282,6 +77309,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||hn.bfvvs.com^
 ||hn1jpw5sjo.cn^
 ||hn68fvwj.n.cdn6ao.vip^
+||hn68fvwj.n.cdnrn.com^
 ||hnasd.com^
 ||hnbhrt.xyz^
 ||hnbhrt.xyz^
@@ -81388,6 +81416,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||insightera.com^$third-party
 ||insightgrit.com^$third-party
 ||insights-mxp-cdn.coursecareers.com^
+||insights-tag.convertkit.com^
 ||insights.53.com^
 ||insights.academy.com^
 ||insights.affilimate.com^
@@ -84584,6 +84613,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||kfpicimage.xyz^
 ||kfqdf.com/$script
 ||kfqdf.com/$script
+||kft.2dhxa.com^
 ||kft.5kx3n.com^
 ||kft.82tkk.com^
 ||kft.v3hv6.com^
@@ -85095,6 +85125,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||kowuie.sydneypass.info^
 ||kp12a.top^
 ||kpakcv.com^
+||kpbydfdbcgzjniv13.dgqvy.com^
 ||kpbzar.warbyparker.com^
 ||kpcyic.sportisimo.cz^
 ||kpfvaq.schuhe.de^
@@ -86184,6 +86215,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||lcf.cmplay.cmcm.com^
 ||lchzwz.com^
 ||lciapi.ninthdecimal.com^
+||lclf.lol^
 ||lco9.ag8.com^
 ||lcodff.uta-net.com^
 ||lcs-cops.adobe.io^
@@ -96852,6 +96884,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||n98-v-readingvideo.qznovelvod.com^
 ||n9ujxzht.n.cdn6ao.vip^
 ||n9ujxzht.n.cdn7ab.vip^
+||n9ujxzht.n.cdnrn.com^
 ||na-pages.husqvarna.com^
 ||na.groupondata.com^
 ||na02.meiyingnet.com^
@@ -100078,6 +100111,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||otclick-adv.ru^$third-party
 ||otel-collector.lenta.tech^
 ||otel-gw.booking.com^
+||otel-hfo.fareharbor.engineering/v1/traces
 ||otel-mobile.doordash.com^
 ||otf.msn.com^
 ||otg.mblycdn.com/bundles/cmp.js
@@ -103625,6 +103659,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||purcartz.com^
 ||purebloom.net^
 ||purebuy.club^
+||pureinfotech.com/media/api/send
 ||purevideo.com^$third-party
 ||purevideo.com^*/pvshim.gif?
 ||purl.org^
@@ -107902,6 +107937,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||s522.top^
 ||s5f4aq29.top^
 ||s5g.cn^
+||s5ne39g.rkeiv7xs.com^
 ||s5yx5w.top^
 ||s6.bfzycdn.com^
 ||s6.sugarnotfall.net^
@@ -110290,6 +110326,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||sentry.siepomaga.pl^
 ||sentryapi.89609335.com^
 ||sentryapi1.hbcdfc.com^
+||sentryapi3.codema0.com^
 ||sentrymagic.com^
 ||sentrytrack.yiye.ai^
 ||senvf4ar.cloud.model.opendun.com^
@@ -115960,6 +115997,8 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||sqxst.com^$third-party
 ||sqxst.com^$third-party
 ||sqznt.cn^
+||sr-cdn.shiprocket.in/sr-promise/static/iframe.html
+||sr-cdn.shiprocket.in/sr-promise/static/uc.js
 ||sr0.cn.w.kunlunaq.com^
 ||sr0.cn^
 ||sr1x.yl.ag^
@@ -116938,6 +116977,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||star.s-qec.com.cdn2.mlycdn.com^
 ||star8.net^
 ||star8.net^
+||staradmiral.com^
 ||starchild.odencat.com^
 ||starfiles.co/analytics.php
 ||starfish.pandora.xiaomi.com^
@@ -117389,6 +117429,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||static.niwodai.com^
 ||static.nresystems.com^
 ||static.osalta.eu^
+||static.p7zgr.com^
 ||static.paddlewaver.com^
 ||static.parsely.com^$domain=spiegel.de
 ||static.parsely.com^$third-party
@@ -121791,6 +121832,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||thetimes.co.uk/track?
 ||thetruth.com/pd.js
 ||thetruthaboutcars.com/api/slots
+||theverge.com/SendEventData
 ||thewavebeats.com^
 ||thewhizproducts.com^$third-party
 ||thewindowsclub.com/wp-content/themes/genesis/lib/js/skip-links.min.js
@@ -122582,6 +122624,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||todomercadoweb.es/pixel
 ||toeopa.doutornature.com^
 ||toeurope.cn^
+||toffeetribe.com^
 ||tofupancake.com^
 ||tofusquirrel.com^
 ||together.ai/otel/v1/traces
@@ -126513,6 +126556,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||twh5.com^
 ||twinplan.com^
 ||twistairclub.net.anwalt.de^
+||twistboat.com^
 ||twistloss.com^
 ||twisty.net^
 ||twitter-badges.s3.amazonaws.com^
@@ -130547,6 +130591,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||watch.stctv.com^
 ||watch.vipa.me^
 ||watchadsontape.com/stat/
+||watchbighead.com^
 ||watchtimes.com.cn^$third-party
 ||watchtimes.com.cn^$third-party
 ||watchtower.graindata.com^
@@ -130677,6 +130722,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||wd.jumeiyou.com^
 ||wd.loisyassat.com^
 ||wd3gvp5b.n.cdn7ab.vip^
+||wd3gvp5b.n.cdnrn.com^
 ||wda.ydt.com.cn^
 ||wdad.cc^
 ||wdad.cc^
@@ -131292,6 +131338,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||weimiaocaishang.com^
 ||weiqiqu.cn^
 ||weiqishidagongrenzuiqiangqishou.com.cn^
+||weirdknight.com^
 ||weishi.baidu.com^
 ||weitietl.com^
 ||weitietl.com^
@@ -132754,6 +132801,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.718pa.com/js/jjj.htm
 ||www.731ii.com^
 ||www.737qq.pw^
+||www.73a230387.cc^
 ||www.73qzwg.vip^
 ||www.76qh.top^
 ||www.77dvd.com/js/bac/$script
@@ -133085,6 +133133,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.dbrtkwaa81.com^
 ||www.dc225.fun^
 ||www.dcc108.xyz^
+||www.dd2557.com^
 ||www.dd5687.com^
 ||www.dd6568.com^
 ||www.dd7556.com^
@@ -133194,6 +133243,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.fenqile.com^
 ||www.ffftib275.vip^$important
 ||www.ffftib275.vip^$important
+||www.ffgxv.com^
 ||www.fgzs180.com^
 ||www.fhwj918.com^
 ||www.fi11aa198.com^
@@ -134012,6 +134062,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.smtlm.cc^
 ||www.smyy-tv.com^$important
 ||www.smyy-tv.com^$important
+||www.snin76.cc^
 ||www.snta0034.com^
 ||www.softtrack08.com^
 ||www.soil5hear.com^
@@ -134053,6 +134104,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.talkingdata.net^
 ||www.tank3pull.com^
 ||www.tapplay.vip^
+||www.tb6999.com^
 ||www.tctakoh.com^
 ||www.tctakoh.com^
 ||www.tecunonline.com^
@@ -134228,6 +134280,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.wild8prey.com^
 ||www.wivo2gaza.com^
 ||www.wjy180.com^
+||www.wlnmxti2356.vip^
 ||www.wndlkj.com^
 ||www.wndlkj.com^
 ||www.woai00.com/Scripts/*-hengfu.js
@@ -135413,6 +135466,8 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||xjkf.zzhang1.com.w.cdngslb.com^
 ||xjkf.zzhang1.com^
 ||xjkf1.a03me9.com^
+||xjkf1.esszqw.com.w.cdngslb.com^
+||xjkf1.esszqw.com^
 ||xjkf1.fsxuub.com.w.cdngslb.com^
 ||xjkf1.fsxuub.com^
 ||xjkf1.hq7nc.com.w.cdngslb.com^
@@ -136912,6 +136967,8 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ylug.720lu.com^
 ||ylunion.com^
 ||ylunion.com^
+||ylwlasflslalsd21.cehmr.com.019ecedc.cdnhwcvix16.com^
+||ylwlasflslalsd21.cehmr.com^
 ||ylwy168.com^
 ||ylylaa.top^
 ||ylylzz.top^
@@ -137006,6 +137063,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||yodo1.com^
 ||yofprpv.cn^
 ||yofprpv.cn^
+||yogatryout.com^
 ||yogolp.beststl.com^
 ||yohle.com^
 ||yohle.com^
@@ -137421,6 +137479,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||yumi06.com^
 ||yumimobi.com^
 ||yummylink.funcapital.com^
+||yummymacaroni.com^
 ||yun-hl.3g.qq.com^
 ||yun-hl.3g.qq.com^
 ||yun.dui88.com^
@@ -138793,6 +138852,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||zo66.com^
 ||zodalt.com^
 ||zodhqv.peterson.fr^
+||zodiacglass.com^
 ||zodxgk.lecoqsportif.com^
 ||zoetrekker.com^
 ||zokjds.com/js/xiao.js
