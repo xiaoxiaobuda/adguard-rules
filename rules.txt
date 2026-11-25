@@ -28283,6 +28283,7 @@ al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,edmontonsu
 al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,edmontonsun.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,mlive.com,news8000.com,nj.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,siliconera.com,syracuse.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,edmontonsun.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,mlive.com,news8000.com,nj.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,siliconera.com,syracuse.com,thebeenews.com,themarysue.com,theoutlookonline.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,nj.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
+al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,touchtapplay.com,tweaktown.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 al.com,attackofthefanboy.com,beavertonvalleytimes.com,destructoid.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 al.com,attackofthefanboy.com,destructoid.com,edmontonsun.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,mlive.com,news8000.com,nj.com,oregonlive.com,pcwelt.de,pennlive.com,primagames.com,progameguides.com,siliconera.com,syracuse.com,themarysue.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 al.com,attackofthefanboy.com,destructoid.com,edmontonsun.com,gamepur.com,gamerjournalist.com,gameskinny.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,mlive.com,news8000.com,nj.com,pcwelt.de,pennlive.com,primagames.com,progameguides.com,queerty.com,siliconera.com,syracuse.com,themarysue.com,touchtapplay.com,wegotthiscovered.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
@@ -36774,6 +36775,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||198.16.35.46^
 ||198.16.61.27^
 ||198558.com^
+||1988ad.shibo27.app^
 ||198game.com^
 ||198game.com^
 ||199.116.177.156^$domain=~fc2.jp.ip
@@ -38431,6 +38433,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||3wtuan.com^
 ||3wtuan.com^
 ||3wz6z.bchuangpi.cn^
+||3xmbv9gu1fbn.r5v2f1d9swpaq.ezalnp.com.eo.dnse3.com^
 ||3xwb.720lu.com^
 ||3y3u.011.com^
 ||3yej.xyz^
@@ -39583,6 +39586,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||65677358625.com^
 ||65a4fa1469c06d78.com^
 ||65f8dc8c80da9d14.com^
+||65r7t8y9uhi.us4yfshwvacd.com^
 ||66.203.148.15^
 ||66.203.156.174^
 ||66.203.156.175^
@@ -39741,6 +39745,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||69743.loans^
 ||698444.lol^
 ||69852b1734.com^
+||6999h.cc^
 ||699c.my^
 ||69a.gg^
 ||69bfe01be02b42e8.com^
@@ -39788,6 +39793,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||6e10831926ae7a39.com^
 ||6e2j.hikedj.com^
 ||6edcbe0be9588537.aladcdn.com^
+||6ef74d.shibovip95.com^
 ||6f866.top^
 ||6f9tg.kaifu777.com^
 ||6fdghjidfg89sdfhdio.bolization.xcdbrd.com^
@@ -51429,6 +51435,8 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||api.shanhutech.cn^
 ||api.share.mob.com^
 ||api.shuzilm.cn^
+||api.sided.co/embed/registerDebateEvent
+||api.sided.co/embed/updateSession
 ||api.similarweb.com^
 ||api.simpleruning.cn/api/adserving^
 ||api.simpleruning.cn/api/adserving^
@@ -66743,6 +66751,8 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||download.sharexpere.com^
 ||download.shiexy.com^
 ||download.shiftsmart.com^
+||download.shirui1004.com.gccdn.net^
+||download.shirui1004.com^
 ||download.sj.qq.com^
 ||download.spotangels.com^
 ||download.supercoating.com.hk^
@@ -73885,6 +73895,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||gg.blueidea.com^
 ||gg.caixin.com^
 ||gg.cs090.com^
+||gg.deals/scripts/track-gtm.js
 ||gg.dsxdn.com^
 ||gg.gao7.com^
 ||gg.haianw.com^
@@ -75356,6 +75367,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||greycdn.net.^
 ||greycdn.net^
 ||greyinstrument.com^
+||greynoise.io/nvhc9u4gxsagNjY3ZGQ0MGViYjgwOTVlODlmMjc1NjM5/
 ||greywolfcdn.net^
 ||grfz.de^$third-party
 ||grgnsht.nzxt.com^
@@ -75459,6 +75471,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||gs100.tzcq.longget.com^
 ||gs307.com^
 ||gs307.com^
+||gs4nyuo5dxtegc.r5v2f1d9swpaq.ezalnp.com^
 ||gsasolutionssecure.gsa.gov^
 ||gsbygc.clarks.eu^
 ||gscatk.cn^
@@ -77842,6 +77855,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||htty157.com^
 ||htvixv.xyz^
 ||htvixv.xyz^
+||htxcdf.59qnh.com^
 ||htxcds.2jh1l.com^
 ||htys123.com/pic/$image
 ||htys123.com/pic/$image
@@ -82179,6 +82193,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ivjwpjd.bqsawm.cn^
 ||ivmwbl.hear.com^
 ||ivonitsa.openapp.link^
+||ivoryandcrow.com^
 ||ivqtrjt.cn^
 ||ivqtrjt.cn^
 ||ivrnfvlcgubm.www.cefirates.com^
@@ -86862,6 +86877,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||lightstep.kaizen.nvidia.com^
 ||lightstep.medium.systems^*/reports
 ||lighttalon.com^
+||lightwars.com^
 ||ligxyv.hackers.co.kr^
 ||lihong.ltd^
 ||lihong.ltd^
@@ -105439,6 +105455,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||r7j.cn^
 ||r7ls.net^$third-party
 ||r7t7p5.top^
+||r7t8y9uhi.us4yfshwvacd.com^
 ||r82tmbfb7qgeawsf.oz8xhen.top^
 ||r8nu86wg.me^
 ||r8qu74.com^
@@ -109877,6 +109894,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||secure.tube6sour.com^
 ||secure.tula9mari.com^
 ||secure.valleymed.org^
+||secure.valnetinc.com/discover
 ||secure.valpak.com^
 ||secure.vane3alga.com^
 ||secure.venture-enterprising.com^
@@ -110969,8 +110987,10 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||shibo.gtm-cloudflare.net^
 ||shibo254.com.gtm-sharkddos.net^
 ||shibo254.com^
+||shibo27.app.361cyd.net^
 ||shibo57.app^
 ||shibovip135.com^
+||shibovip95.com.gtm-sharkddos.net^
 ||shicimingju.com/scmjddd/
 ||shicimingju.com/scmjddd/
 ||shiekh.com/iJ55yhVs/init.js
@@ -120607,6 +120627,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||tangram-1251316161.file.myqcloud.com^$important
 ||tangram-config.gdt.qq.com^
 ||tangram.e.qq.com^
+||tangshan.cheurq.cn^
 ||tangyamount.com^
 ||tangycover.com^
 ||tangyoubeibanjuesaiguoyuduizhenqueding.com.cn^
@@ -122041,6 +122062,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||tikz.cn^
 ||tilanalytics.timesinternet.in^
 ||tildacdn.com/pixel.png
+||tiles.openfreemap.org/planet
 ||tilt.bankofamerica.com^
 ||tiltonbots.com^
 ||tim.nextinpact.com^
@@ -122092,6 +122114,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||tiplink.io/fp-agent.js
 ||tippcom01.tipp24.com^
 ||tips.delt.io
+||tips.delt.io^
 ||tips.logger.baofeng.com^
 ||tipsport.sk/c/1x1.php?
 ||tipstats.onepagelove.com^
@@ -126270,6 +126293,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ttlm.cc^
 ||ttlm.cc^
 ||ttlowe.com^
+||ttlspop.fcwxpb.cn^
 ||ttly888.com^
 ||ttly888.com^
 ||ttm.htfmbt.com^
@@ -127591,6 +127615,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||uniplayad.com^
 ||uniqlo.hl.cn^
 ||uniqodo.com^$third-party
+||uniqueness.greenmangaming.com^
 ||uniregistry.com^
 ||uniregistry.com^
 ||unitacs.m.taobao.com^
@@ -127930,6 +127955,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||urmgui.nationsphotolab.com^
 ||uroffice.cn^
 ||uroqgj.wind.it^
+||urpmf1400.com^
 ||urr.kumamoto-food.com^
 ||urs.metacritic.com^
 ||urs.microsoft.com.nsatc.net^
@@ -131723,6 +131749,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||wirewuss.com^$third-party
 ||wirjoi.meetsmore.com^
 ||wirypaste.com^
+||wisdomlab.new.oberyun.com^
 ||wise-novel-authority-logo.cdn.bcebos.com^
 ||wisedotcom.com^
 ||wiseow.w48pgnni.com^
@@ -134030,6 +134057,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.shhzcj.cn^
 ||www.shibo249.com^
 ||www.shibo254.com^
+||www.shibo27.app^
 ||www.shibo57.app^
 ||www.shibovip135.com^
 ||www.shibovip204.com^
@@ -134424,6 +134452,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||www.youtube.com/ptracking?
 ||www.youzonggw.com^
 ||www.youzonggw.com^
+||www.yperrdd1400.vip^
 ||www.ysryvra640.vip^
 ||www.yt33.asia^
 ||www.yueyuego.com^
