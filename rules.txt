@@ -25858,6 +25858,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 @@||member.bilibili.com^
 @@||member.jiaoyimao.com^
 @@||members.bitcomet.com^
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||merchant.ele.me^
 @@||merlincdn.net^*/common/images/spacer.gif$image,domain=turkcell.com.tr
 @@||mesh.hihonor.com^$important
@@ -27750,6 +27751,7 @@ $third-party,~image,domain=12zw.com|32xs.org|3xs.cc|baoshuu.com|bbiqugew.com|biq
 @@||woniu.com^
 @@||woocall.sina.com.cn^
 @@||work.weixin.qq.com^
+@@||workingclassheroes.co.uk/gtg-tm/gtm.js$~third-party
 @@||world.qpic.cn^
 @@||world.qq.com^
 @@||worldwide.sogou.com^
@@ -32782,6 +32784,7 @@ tieba.baidu.com##.more_btn_package
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.tuijian-wrap
 tieba.baidu.com##.tuijian-wrap
+tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##A[class='pb_cut_hot_recommend_content j_recommend_item']
 tieba.baidu.com##A[class='pb_cut_hot_recommend_content j_recommend_item']
 tieba.baidu.com##A[class='recommend_item j_recommend_item']
@@ -49078,6 +49081,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||ai-sougou.hl.cn^
 ||ai-static.vivo.com.cn^
 ||ai-telegram-telegram.com.cn^
+||ai-watch.live/__l5e/trackevents
 ||ai-youdao-com.hl.cn^
 ||ai-youdao.hl.cn^
 ||ai.advertisement.alibabacorp.sm.cn^
@@ -75065,6 +75069,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||gog9.qzdfc.com^
 ||gogaej.momastore.jp^
 ||gogekiji.cdnfree.org^
+||gogoanime.is/anclytic-ajax
 ||gogobaidu1e3c3b-goa.gzrxjm.com^
 ||gogodouyu1e3c3b-gob.servicefu.com^
 ||gogofunding.actonservice.com^
@@ -101729,6 +101734,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||petametrics.com/*/activity
 ||petametrics.com/*/modal
 ||petametrics.com^
+||petametrics.com^$third-party,domain=~athlonsports.com|~meidasnews.com|~telegraph.co.uk|~thestreet.com
 ||petametrics.com^$third-party,domain=~meidasnews.com|~telegraph.co.uk|~thestreet.com
 ||petametrics.com^$third-party,domain=~telegraph.co.uk|~thestreet.com
 ||petersonjace.shop^
@@ -119403,6 +119409,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||support.qiu630.com^
 ||support.ricoh.de^
 ||support.ricoh.fr^
+||support.roku.com/api/1.0/uma
 ||support.wechat.com^
 ||support2.flex.com^
 ||support3.flex.com^
@@ -121655,6 +121662,7 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||tendertest.com^
 ||tenekslu.com^
 ||tenekslu.com^
+||tenfashions.com^
 ||tengfeidn.cn^
 ||tengointernet.actonservice.com^
 ||tengtv.com/skin/xin/Picture/800-70.gif
