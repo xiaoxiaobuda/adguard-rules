@@ -1,0 +1,6 @@
+# 本地补充规则：每行一条，支持纯域名 / hosts / ||域名^ / @@||域名^
+# 以 ! 或 # 开头的行会被忽略；修改后下次自动构建生效。
+# 示例：
+# ||example-ads.com^
+# @@||example.com^$important
+# 0.0.0.0 tracker.example.org
