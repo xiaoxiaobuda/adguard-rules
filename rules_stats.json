@@ -1,0 +1,92 @@
+{
+  "last_build": "2026-12-01T00:15:02+08:00",
+  "duration_seconds": 12.8,
+  "sources_total": 13,
+  "sources_ok": 13,
+  "raw_lines": 1090465,
+  "parsed_rules": 921197,
+  "blacklist": 404903,
+  "whitelist": 4401,
+  "custom_rules": 1109,
+  "total_rules": 410413,
+  "sources": [
+    {
+      "name": "10007 广告规则",
+      "status": "ok",
+      "lines": 17974,
+      "url": "https://lingeringsound.github.io/10007/adb.txt"
+    },
+    {
+      "name": "666 规则",
+      "status": "ok",
+      "lines": 31456,
+      "url": "https://raw.githubusercontent.com/qq5460168/666/refs/heads/master/rules.txt"
+    },
+    {
+      "name": "AdBlock DNS (217heidai)",
+      "status": "ok",
+      "lines": 258105,
+      "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt"
+    },
+    {
+      "name": "AdGuard DNS filter",
+      "status": "ok",
+      "lines": 240552,
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt"
+    },
+    {
+      "name": "DD-AD",
+      "status": "ok",
+      "lines": 1636,
+      "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"
+    },
+    {
+      "name": "EasyPrivacy",
+      "status": "ok",
+      "lines": 57687,
+      "url": "https://easylist.to/easylist/easyprivacy.txt"
+    },
+    {
+      "name": "GOODBYEADS",
+      "status": "ok",
+      "lines": 122012,
+      "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt"
+    },
+    {
+      "name": "SM-Ad-FuckU-hosts",
+      "status": "ok",
+      "lines": 5479,
+      "url": "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/master/SMAdHosts"
+    },
+    {
+      "name": "adblock_plus",
+      "status": "ok",
+      "lines": 221900,
+      "url": "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt"
+    },
+    {
+      "name": "anti-ad",
+      "status": "ok",
+      "lines": 100018,
+      "url": "https://anti-ad.net/adguard.txt"
+    },
+    {
+      "name": "jiekouAD",
+      "status": "ok",
+      "lines": 5941,
+      "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt"
+    },
+    {
+      "name": "海哥 HG",
+      "status": "ok",
+      "lines": 13267,
+      "url": "https://raw.githubusercontent.com/2771936993/HG/main/hg1.txt"
+    },
+    {
+      "name": "海哥规则",
+      "status": "ok",
+      "lines": 14432,
+      "url": "https://raw.githubusercontent.com/HAI010415/HAIADLJ/refs/heads/main/gandiaohs_zyb.txt"
+    }
+  ]
+}
