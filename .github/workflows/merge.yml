@@ -22,10 +22,13 @@ jobs:
           wget -O rule2.txt "https://raw.githubusercontent.com/2771936993/HG/main/hg1.txt"
           wget -O rule3.txt "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/master/SMAdHosts"
           wget -O rule4.txt "https://easylist.to/easylist/easyprivacy.txt"
-          wget -O rule5.txt "https://raw.githubusercontent.com/xiaoxiaobuda/adguardhome-ad/refs/heads/main/kuanhei.txt"
+          wget -O rule5.txt "hhttps://lingeringsound.github.io/10007/adb.txt"
           wget -O rule6.txt "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"
           wget -O rule7.txt "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt"
           wget -O rule8.txt "https://raw.githubusercontent.com/qq5460168/666/refs/heads/master/rules.txt"
+          wget -O rule9.txt "https://anti-ad.net/adguard.txt"
+          wget -O rule10.txt "https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt"
+          wget -O rule11.txt "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt"
           cat *.txt > all.txt
           
       - name: 格式化 + 去重 + 生成AGH标准规则
