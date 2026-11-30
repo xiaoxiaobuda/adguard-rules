@@ -1,0 +1,96 @@
+{
+  "sources": [
+    {
+      "name": "海哥规则",
+      "url": "https://raw.githubusercontent.com/HAI010415/HAIADLJ/refs/heads/main/gandiaohs_zyb.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/HAI010415/HAIADLJ@main/gandiaohs_zyb.txt"
+      ]
+    },
+    {
+      "name": "海哥 HG",
+      "url": "https://raw.githubusercontent.com/2771936993/HG/main/hg1.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/2771936993/HG@main/hg1.txt"
+      ]
+    },
+    {
+      "name": "SM-Ad-FuckU-hosts",
+      "url": "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/master/SMAdHosts",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/2Gardon/SM-Ad-FuckU-hosts@master/SMAdHosts"
+      ]
+    },
+    {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "enabled": true
+    },
+    {
+      "name": "10007 广告规则",
+      "url": "https://lingeringsound.github.io/10007/adb.txt",
+      "enabled": true
+    },
+    {
+      "name": "DD-AD",
+      "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/afwfv/DD-AD@main/rule/DD-AD.txt"
+      ]
+    },
+    {
+      "name": "jiekouAD",
+      "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/damengzhu/banad@main/jiekouAD.txt"
+      ]
+    },
+    {
+      "name": "666 规则",
+      "url": "https://raw.githubusercontent.com/qq5460168/666/refs/heads/master/rules.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/qq5460168/666@master/rules.txt"
+      ]
+    },
+    {
+      "name": "anti-ad",
+      "url": "https://anti-ad.net/adguard.txt",
+      "enabled": true
+    },
+    {
+      "name": "GOODBYEADS",
+      "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt",
+      "fallbacks": [
+        "https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "AdGuard DNS filter",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt",
+      "enabled": true
+    },
+    {
+      "name": "adblock_plus",
+      "url": "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/uniartisan/adblock_list@master/adblock_plus.txt"
+      ]
+    },
+    {
+      "name": "AdBlock DNS (217heidai)",
+      "url": "https://github.boki.moe/https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
+      "fallbacks": [
+        "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt"
+      ],
+      "enabled": true
+    }
+  ]
+}
