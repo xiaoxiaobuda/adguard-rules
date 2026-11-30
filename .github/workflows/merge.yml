@@ -29,6 +29,7 @@ jobs:
           wget -O rule9.txt "https://anti-ad.net/adguard.txt"
           wget -O rule10.txt "https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt"
           wget -O rule11.txt "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt"
+          wget -O rule12.txt "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt"
           cat *.txt > all.txt
           
       - name: 格式化 + 去重 + 生成AGH标准规则
