@@ -35,7 +35,7 @@ ANCHOR_RE = re.compile(
     rf"^((?:\*\.)?(?:{LABEL}\.)+{LABEL})(?:\^(.*))?$", re.IGNORECASE
 )
 INLINE_COMMENT_RE = re.compile(r"\s+[!#]")
-BROWSER_ONLY_MARKERS = ("##", "#@#", "#$#", "#@$#", "#%#", "#@%#", "#?", "#@?#")
+BROWSER_ONLY_MARKERS = ("##", "#@#", "#$#", "#@$#", "#%#", "#@%#", "#?#", "#@?#")
 
 LOOPBACK_V4 = ipaddress.ip_network("127.0.0.0/8")
 UNSPECIFIED_V4 = ipaddress.ip_address("0.0.0.0")
