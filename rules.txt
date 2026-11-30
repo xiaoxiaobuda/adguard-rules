@@ -1,6 +1,6 @@
 ! Title: xiaoxiaobuda/adguard-rules
 ! Description: AdGuard Home DNS 合并规则（自动构建）
-! Last modified: 2026-12-01 00:15:02 +0800
+! Last modified: 2026-12-01 00:17:49 +0800
 ! Sources: 13/13
 ! Rules: 410413
 ! Block: 404903 | Allow: 4401 | Custom: 1109
