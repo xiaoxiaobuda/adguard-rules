@@ -16,6 +16,12 @@
       "lines": 17974,
       "url": "https://lingeringsound.github.io/10007/adb.txt"
     },
+      {
+      "name": "23-4",
+      "status": "ok",
+      "lines": 1636,
+      "url": "https://www.23-4.cn/rules/234dns-block.txt"
+    },
     {
       "name": "666 规则",
       "status": "ok",
@@ -37,7 +43,7 @@
     {
       "name": "DD-AD",
       "status": "ok",
-      "lines": 1636,
+      "lines": 2636,
       "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"
     },
     {
