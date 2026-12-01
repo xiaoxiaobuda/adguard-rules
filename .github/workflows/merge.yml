@@ -17,6 +17,11 @@ concurrency:
 permissions:
   contents: write
 
+# 防膨胀设计：生成的大文件只推到 dist 孤儿分支，且该分支永远只保留 1 个提交。
+# main 分支仅存脚本/配置/文档，历史体积恒定，不会随每天的规则更新而膨胀。
+env:
+  ARTIFACTS: rules.txt whitelist.txt rules_stats.json
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,24 +29,80 @@ jobs:
       - name: 拉取仓库
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: 准备 Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      - name: 恢复上次规则作为校验基准
+        # 产物不在 main 分支，需从 dist 取回上一次的 rules.txt，
+        # 这样脚本的骤降/暴涨保护才能对比新旧规则数
+        run: |
+          git fetch origin dist:refs/remotes/origin/dist 2>/dev/null || true
+          if git cat-file -e origin/dist:rules.txt 2>/dev/null; then
+            git show origin/dist:rules.txt > rules.txt
+            echo "已恢复上次规则作为基准：$(wc -l < rules.txt) 行"
+          else
+            echo "dist 分支尚不存在，首次构建跳过基准对比"
+          fi
+
       - name: 合并规则
+        # 数量骤降 / 暴涨 / 超限 / 全源失败时脚本返回非 0，CI 自动失败且不动 dist
         run: python merge_rules.py --workers 6 --timeout 45 --retries 2
 
-      - name: 提交更新
+      - name: 校验产物
         run: |
+          set -euo pipefail
+          test -s rules.txt
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          stats = json.loads(Path('rules_stats.json').read_text(encoding='utf-8'))
+          assert stats['total_rules'] > 1000, '规则数异常偏少'
+          assert stats['sources_ok'] > 0, '无可用规则源'
+          lines = [l for l in Path('rules.txt').read_text(encoding='utf-8').splitlines()
+                   if l and not l.startswith('!')]
+          assert len(lines) == len(set(lines)), '输出存在重复规则'
+          assert all(l.startswith(('||', '@@||')) for l in lines), '存在非法规则行'
+          print(f"校验通过：{len(lines)} 条规则")
+          PY
+
+      - name: 发布到 dist 分支（单提交，历史不膨胀）
+        run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rules.txt whitelist.txt rules_stats.json
-          if git diff --cached --quiet; then
-            echo "规则无变化，跳过提交"
-          else
-            git commit -m "chore: 更新规则 $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
-          fi
+
+          # 把本次产物暂存到仓库外，避免被 checkout 孤儿分支时清除
+          STAGE=$(mktemp -d)
+          cp $ARTIFACTS "$STAGE/"
+
+          # 读取远端已有 dist 的规则数，用于对比（不保留其历史）
+          git fetch origin dist:refs/remotes/origin/dist 2>/dev/null || true
+
+          # 创建无父提交的孤儿分支：历史永远只有 1 个 commit
+          git checkout --orphan dist-build
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+
+          # 仅放入规则产物 + 一份简短说明
+          cp "$STAGE"/rules.txt "$STAGE"/whitelist.txt "$STAGE"/rules_stats.json .
+          {
+            echo "# 规则产物分支"
+            echo
+            echo "本分支由 GitHub Actions 自动生成，每个构建都是**无父提交的单提交**，历史不会膨胀。"
+            echo "请勿在此分支手动提交；源码与配置在 main 分支。"
+            echo
+            echo "订阅地址："
+            echo "- 主规则：\`https://raw.githubusercontent.com/xiaoxiaobuda/adguard-rules/dist/rules.txt\`"
+            echo "- 白名单：\`https://raw.githubusercontent.com/xiaoxiaobuda/adguard-rules/dist/whitelist.txt\`"
+          } > README.md
+
+          git add -A
+          git commit -m "chore: 发布规则 $(date -u +'%Y-%m-%d %H:%M UTC')"
+
+          # 强制更新远端 dist 分支：旧提交失去引用后会被 GC，历史体积恒定
+          git push --force origin dist-build:dist
+          echo "已发布到 dist 分支"

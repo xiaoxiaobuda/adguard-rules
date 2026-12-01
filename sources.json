@@ -34,11 +34,6 @@
       "url": "https://lingeringsound.github.io/10007/adb.txt",
       "enabled": true
     },
-      {
-      "name": "23-4",
-      "url": "https://www.23-4.cn/rules/234dns-block.txt",
-      "enabled": true
-    },
     {
       "name": "DD-AD",
       "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt",
@@ -95,6 +90,37 @@
       "fallbacks": [
         "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt"
       ],
+      "enabled": true
+    },
+    {
+      "name": "oisd (Adblock Plus)",
+      "url": "https://big.oisd.nl/",
+      "enabled": true,
+      "fallbacks": [
+        "https://small.oisd.nl/"
+      ]
+    },
+    {
+      "name": "乘风 (228_optimized)",
+      "url": "https://filters.adtidy.org/android/filters/228_optimized.txt",
+      "enabled": true
+    },
+    {
+      "name": "防钓鱼 (urlhaus)",
+      "url": "https://urlhaus-filter.pages.dev/urlhaus-filter-ag-online.txt",
+      "enabled": true
+    },
+    {
+      "name": "StevenBlack hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "enabled": true,
+      "fallbacks": [
+        "https://cdn.jsdelivr.net/gh/StevenBlack/hosts@master/hosts"
+      ]
+    },
+    {
+      "name": "23-4 (234dns)",
+      "url": "https://www.23-4.cn/rules/234dns-block.txt",
       "enabled": true
     }
   ]

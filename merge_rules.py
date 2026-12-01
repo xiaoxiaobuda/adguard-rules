@@ -44,6 +44,10 @@ LOCAL_V6 = {ipaddress.ip_address("::"), ipaddress.ip_address("::1")}
 MAX_SOURCE_BYTES = 64 * 1024 * 1024
 MIN_SOURCE_BYTES = 64
 MIN_EXPECTED_RATIO = 0.60  # 新规则数低于旧规则的 60% 时视为异常
+MAX_GROWTH_RATIO = 1.50    # 新规则数超过旧规则的 150% 时视为异常（防止上游注入垃圾）
+MAX_TOTAL_RULES = 800_000  # 规则总数硬上限，超过则中止并保留旧文件
+MAX_OUTPUT_BYTES = 48 * 1024 * 1024  # 单个输出文件体积硬上限
+LOW_YIELD_RATIO = 0.01     # 单源有效规则占比低于 1% 时告警（疑似源失效/格式变化）
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -225,6 +229,7 @@ def fetch_source(source: dict, path: Path, timeout: float, retries: int) -> tupl
                     time.sleep(1)
     raise RuntimeError(f"全部地址下载失败: {last_error}")
 
+
 def load_sources(path: Path) -> list[dict]:
     try:
         config = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -301,6 +306,7 @@ def render_rules(
         f"! Sources: {stats['sources_ok']}/{stats['sources_total']}",
         f"! Rules: {total}",
         f"! Block: {len(black)} | Allow: {len(white)} | Custom: {len(custom)}",
+        f"! Hard limit: {MAX_TOTAL_RULES} rules / {MAX_OUTPUT_BYTES // 1024 // 1024}MB",
         "! 白名单以 @@|| 开头并带 $important，冲突时优先放行",
         "",
     ]
@@ -366,15 +372,37 @@ def main() -> int:
 
     rules: list[tuple[str, bool]] = []
     raw_lines = 0
+    contribution: dict[str, dict[str, int]] = {}
     for index, source in enumerate(sources, 1):
         path = cache_path(cache_dir, index, source)
         if not path.exists():
             continue
+        source_raw = source_parsed = 0
         for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+            source_raw += 1
             raw_lines += 1
             parsed = parse_rule(line)
             if parsed:
                 rules.append(parsed)
+                source_parsed += 1
+        contribution[source["name"]] = {"raw": source_raw, "parsed": source_parsed}
+
+    # 把每个源的有效贡献并入统计，标记低产出源（格式变化 / 源失效的早期信号）
+    for item in source_stats:
+        info = contribution.get(item["name"])
+        if not info or info["raw"] < 50:
+            continue
+        rate = info["parsed"] / info["raw"]
+        item["raw"] = info["raw"]
+        item["parsed"] = info["parsed"]
+        item["yield"] = round(rate, 4)
+        if rate < LOW_YIELD_RATIO:
+            item["low_yield"] = True
+            print(
+                f"[告警] {item['name']} 有效规则仅 {rate:.1%}"
+                f"（{info['parsed']}/{info['raw']}），请检查源格式是否变化",
+                file=sys.stderr,
+            )
 
     # 本地补充规则
     local = root / "local-rules.txt"
@@ -411,17 +439,29 @@ def main() -> int:
 
     output_path = root / args.output
     previous = count_existing_rules(output_path)
-    if (
-        not args.force
-        and previous > 1000
-        and total < previous * MIN_EXPECTED_RATIO
-    ):
-        print(
-            f"错误：规则数从 {previous} 骤降至 {total}，疑似上游异常；"
-            "已保留原文件，确认后可用 --force 强制重建",
-            file=sys.stderr,
-        )
-        return 3
+    # 防膨胀三重闸门：骤降 / 暴涨 / 绝对上限（任一触发即中止，保留旧文件）
+    if not args.force:
+        if previous > 1000 and total < previous * MIN_EXPECTED_RATIO:
+            print(
+                f"错误：规则数从 {previous} 骤降至 {total}，疑似上游异常；"
+                "已保留原文件，确认后可用 --force 强制重建",
+                file=sys.stderr,
+            )
+            return 3
+        if previous > 1000 and total > previous * MAX_GROWTH_RATIO:
+            print(
+                f"错误：规则数从 {previous} 暴涨至 {total}（超过 {MAX_GROWTH_RATIO:.0%}），"
+                "疑似上游注入异常；已保留原文件，确认后可用 --force 强制重建",
+                file=sys.stderr,
+            )
+            return 4
+        if total > MAX_TOTAL_RULES:
+            print(
+                f"错误：规则数 {total} 超过硬上限 {MAX_TOTAL_RULES}；"
+                "已保留原文件，请检查规则源或调高上限后重试",
+                file=sys.stderr,
+            )
+            return 5
 
     now = datetime.now(CST).isoformat(timespec="seconds")
     stats = {
@@ -435,10 +475,24 @@ def main() -> int:
         "whitelist": len(white),
         "custom_rules": len(custom),
         "total_rules": total,
+        "limits": {
+            "max_total_rules": MAX_TOTAL_RULES,
+            "max_output_bytes": MAX_OUTPUT_BYTES,
+            "min_expected_ratio": MIN_EXPECTED_RATIO,
+            "max_growth_ratio": MAX_GROWTH_RATIO,
+        },
         "sources": sorted(source_stats, key=lambda item: item["name"]),
     }
 
-    atomic_write(output_path, render_rules(black, white, custom, stats))
+    rendered = render_rules(black, white, custom, stats)
+    if len(rendered.encode("utf-8")) > MAX_OUTPUT_BYTES:
+        print(
+            f"错误：输出体积超过硬上限 {MAX_OUTPUT_BYTES // 1024 // 1024}MB；已保留原文件",
+            file=sys.stderr,
+        )
+        return 6
+
+    atomic_write(output_path, rendered)
     whitelist_path = output_path.with_name("whitelist.txt")
     atomic_write(
         whitelist_path,
