@@ -1,14 +1,14 @@
 {
-  "last_build": "2026-12-01T00:17:49+08:00",
-  "duration_seconds": 12.6,
-  "sources_total": 13,
-  "sources_ok": 13,
-  "raw_lines": 1090465,
-  "parsed_rules": 921197,
-  "blacklist": 404903,
+  "last_build": "2026-12-01T11:13:53+08:00",
+  "duration_seconds": 11.3,
+  "sources_total": 14,
+  "sources_ok": 14,
+  "raw_lines": 1106837,
+  "parsed_rules": 936458,
+  "blacklist": 405167,
   "whitelist": 4401,
   "custom_rules": 1109,
-  "total_rules": 410413,
+  "total_rules": 410677,
   "sources": [
     {
       "name": "10007 广告规则",
@@ -16,10 +16,10 @@
       "lines": 17974,
       "url": "https://lingeringsound.github.io/10007/adb.txt"
     },
-      {
+    {
       "name": "23-4",
       "status": "ok",
-      "lines": 1636,
+      "lines": 13258,
       "url": "https://www.23-4.cn/rules/234dns-block.txt"
     },
     {
@@ -31,25 +31,25 @@
     {
       "name": "AdBlock DNS (217heidai)",
       "status": "ok",
-      "lines": 258105,
+      "lines": 257872,
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt"
     },
     {
       "name": "AdGuard DNS filter",
       "status": "ok",
-      "lines": 240552,
+      "lines": 243895,
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt"
     },
     {
       "name": "DD-AD",
       "status": "ok",
-      "lines": 2636,
+      "lines": 1636,
       "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt"
     },
     {
       "name": "EasyPrivacy",
       "status": "ok",
-      "lines": 57687,
+      "lines": 57691,
       "url": "https://easylist.to/easylist/easyprivacy.txt"
     },
     {
