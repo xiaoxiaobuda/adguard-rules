@@ -1,0 +1,182 @@
+{
+  "last_build": "2026-12-12T17:11:47+08:00",
+  "duration_seconds": 16.2,
+  "sources_total": 18,
+  "sources_ok": 18,
+  "raw_lines": 1465499,
+  "parsed_rules": 1263610,
+  "blacklist": 520331,
+  "whitelist": 4405,
+  "custom_rules": 1109,
+  "total_rules": 525845,
+  "limits": {
+    "max_total_rules": 800000,
+    "max_output_bytes": 50331648,
+    "min_expected_ratio": 0.6,
+    "max_growth_ratio": 1.5
+  },
+  "sources": [
+    {
+      "name": "10007 广告规则",
+      "status": "ok",
+      "lines": 17974,
+      "url": "https://lingeringsound.github.io/10007/adb.txt",
+      "raw": 17974,
+      "parsed": 17532,
+      "yield": 0.9754
+    },
+    {
+      "name": "23-4 (234dns)",
+      "status": "ok",
+      "lines": 13258,
+      "url": "https://www.23-4.cn/rules/234dns-block.txt",
+      "raw": 13258,
+      "parsed": 12151,
+      "yield": 0.9165
+    },
+    {
+      "name": "666 规则",
+      "status": "ok",
+      "lines": 31562,
+      "url": "https://raw.githubusercontent.com/qq5460168/666/refs/heads/master/rules.txt",
+      "raw": 31562,
+      "parsed": 30945,
+      "yield": 0.9805
+    },
+    {
+      "name": "AdBlock DNS (217heidai)",
+      "status": "ok",
+      "lines": 276010,
+      "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt",
+      "raw": 276010,
+      "parsed": 275943,
+      "yield": 0.9998
+    },
+    {
+      "name": "AdGuard DNS filter",
+      "status": "ok",
+      "lines": 247950,
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt",
+      "raw": 247950,
+      "parsed": 247941,
+      "yield": 1.0
+    },
+    {
+      "name": "DD-AD",
+      "status": "ok",
+      "lines": 1636,
+      "url": "https://raw.githubusercontent.com/afwfv/DD-AD/main/rule/DD-AD.txt",
+      "raw": 1636,
+      "parsed": 1262,
+      "yield": 0.7714
+    },
+    {
+      "name": "EasyPrivacy",
+      "status": "ok",
+      "lines": 57829,
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "raw": 57829,
+      "parsed": 47803,
+      "yield": 0.8266
+    },
+    {
+      "name": "GOODBYEADS",
+      "status": "ok",
+      "lines": 122012,
+      "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt",
+      "raw": 122012,
+      "parsed": 121642,
+      "yield": 0.997
+    },
+    {
+      "name": "SM-Ad-FuckU-hosts",
+      "status": "ok",
+      "lines": 5479,
+      "url": "https://raw.githubusercontent.com/2Gardon/SM-Ad-FuckU-hosts/master/SMAdHosts",
+      "raw": 5479,
+      "parsed": 5002,
+      "yield": 0.9129
+    },
+    {
+      "name": "StevenBlack hosts",
+      "status": "ok",
+      "lines": 94509,
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "raw": 94509,
+      "parsed": 87678,
+      "yield": 0.9277
+    },
+    {
+      "name": "adblock_plus",
+      "status": "ok",
+      "lines": 226889,
+      "url": "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt",
+      "raw": 226889,
+      "parsed": 77972,
+      "yield": 0.3437
+    },
+    {
+      "name": "anti-ad",
+      "status": "ok",
+      "lines": 103007,
+      "url": "https://anti-ad.net/adguard.txt",
+      "raw": 103007,
+      "parsed": 102941,
+      "yield": 0.9994
+    },
+    {
+      "name": "jiekouAD",
+      "status": "ok",
+      "lines": 5943,
+      "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
+      "raw": 5943,
+      "parsed": 4544,
+      "yield": 0.7646
+    },
+    {
+      "name": "oisd (Adblock Plus)",
+      "status": "ok",
+      "lines": 213785,
+      "url": "https://big.oisd.nl/",
+      "raw": 213785,
+      "parsed": 213773,
+      "yield": 0.9999
+    },
+    {
+      "name": "乘风 (228_optimized)",
+      "status": "ok",
+      "lines": 1297,
+      "url": "https://filters.adtidy.org/android/filters/228_optimized.txt",
+      "raw": 1297,
+      "parsed": 127,
+      "yield": 0.0979
+    },
+    {
+      "name": "海哥 HG",
+      "status": "ok",
+      "lines": 7391,
+      "url": "https://raw.githubusercontent.com/2771936993/HG/main/hg1.txt",
+      "raw": 7391,
+      "parsed": 7369,
+      "yield": 0.997
+    },
+    {
+      "name": "海哥规则",
+      "status": "ok",
+      "lines": 14432,
+      "url": "https://raw.githubusercontent.com/HAI010415/HAIADLJ/refs/heads/main/gandiaohs_zyb.txt",
+      "raw": 14432,
+      "parsed": 8463,
+      "yield": 0.5864
+    },
+    {
+      "name": "防钓鱼 (urlhaus)",
+      "status": "ok",
+      "lines": 24530,
+      "url": "https://urlhaus-filter.pages.dev/urlhaus-filter-ag-online.txt",
+      "raw": 24530,
+      "parsed": 522,
+      "yield": 0.0213
+    }
+  ]
+}
